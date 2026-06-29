@@ -267,7 +267,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const phone = contactPageForm.querySelector('[name="phone"]').value.trim();
       const msg = contactPageForm.querySelector('[name="message"]').value.trim();
 
-      const messageText = `Hello Study Smart Classes Neemuch!\n\nI have a general inquiry:\n- Name: ${name}\n- Phone: ${phone}\n- Message: ${msg}`;
+      const messageText = `Hello Study Smart Classes Delhi!\n\nI have a general inquiry:\n- Name: ${name}\n- Phone: ${phone}\n- Message: ${msg}`;
       const encodedText = encodeURIComponent(messageText);
       window.open(`https://wa.me/918770014107?text=${encodedText}`, '_blank');
     });
@@ -279,7 +279,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const whatsappWidget = document.getElementById('whatsappWidget');
   if (whatsappWidget) {
     whatsappWidget.addEventListener('click', () => {
-      const defaultMsg = "Hello Study Smart Classes (SSC NMH)! I would like to inquire about your coaching classes.";
+      const defaultMsg = "Hello Study Smart Classes (SSC Delhi)! I would like to inquire about your coaching classes.";
       window.open(`https://wa.me/918770014107?text=${encodeURIComponent(defaultMsg)}`, '_blank');
     });
   }
